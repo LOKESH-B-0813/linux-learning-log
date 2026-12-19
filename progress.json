@@ -112,6 +112,12 @@
         "ls --time-style",
         "ls -t"
       ]
+    },
+    "h02": {
+      "date": "2026-12-19",
+      "commands": [
+        "wc --help | head -n 3"
+      ]
     }
   }
 }

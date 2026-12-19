@@ -1,6 +1,6 @@
 # My Linux learning log
 
-Completed **12 of 50** hands-on tasks, each auto-checked on a real Linux shell.
+Completed **13 of 50** hands-on tasks, each auto-checked on a real Linux shell.
 
 | # | Module | Task | Date | Command used |
 |---|---|---|---|---|
@@ -16,3 +16,4 @@ Completed **12 of 50** hands-on tasks, each auto-checked on a real Linux shell.
 | 10 | Finding things | Find a buried file | 2026-10-16 | `find . -name target.conf` |
 | 11 | Finding things | Count lines | 2026-10-16 | `wc -l < numbers.txt >> count.txt` |
 | 12 | Getting help | Ask the manual | 2026-10-16 | `ls -t` |
+| 13 | Getting help | Help without Google | 2026-12-19 | `wc --help \| head -n 3` |
