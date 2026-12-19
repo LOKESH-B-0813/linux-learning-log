@@ -118,6 +118,18 @@
       "commands": [
         "wc --help | head -n 3"
       ]
+    },
+    "p01": {
+      "date": "2026-12-19",
+      "commands": [
+        "lokesh-b@lokesh-b:~/linux-learning-log$ wc --help | head -n 3",
+        "Print newline, word, and byte counts for each FILE, and a total line if more than one FILE is specified.",
+        "Usage: wc [OPTION]... [FILE]...",
+        "lokesh-b@lokesh-b:~/linux-learning-log$",
+        "ls",
+        "chmod deploy.sh",
+        "chmod 755 deploy.sh"
+      ]
     }
   }
 }
